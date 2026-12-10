@@ -1,6 +1,9 @@
 # my-first-repo-
 blah blah 
-adich ninte thala njn polikum kettada 
+ad 
 poderkkka 
-poyillenkii nee enna cheyyum 
-git poda umbee 
+poderk nee enna cheyyum 
+njn oru patt paadam 
+aayoo veendeyy 
+tung tung sharu 
+moonjii 
