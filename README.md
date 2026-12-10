@@ -1,3 +1,3 @@
 # my-first-repo-
 blah blah blah 
-poda pundachi 
+adich ninte thala njn polikum kettada 
